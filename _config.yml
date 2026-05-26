@@ -1,0 +1,5 @@
+title: Random Thoughts
+description: Notes and ideas by Ye Wang
+theme: minima
+plugins:
+  - jekyll-feed
